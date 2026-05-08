@@ -17,7 +17,7 @@ const styles = {
 export const Card = () => {
   return (
     <div style={styles}>
-      <div style={{ fontSize: '1.5rem' }}>山田 太郎</div>
+      <p style={{ marginBlock: 0, fontSize: '1.5rem' }}>山田 太郎</p>
 
       <EditButton />
     </div>

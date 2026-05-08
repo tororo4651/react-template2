@@ -25,4 +25,4 @@ yarn-error.log*
 
 
 # 追加
-react-practice2.code-workspace
+*.code-workspace
